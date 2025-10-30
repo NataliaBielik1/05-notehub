@@ -10,6 +10,7 @@ import NoteForm from "../NoteForm/NoteForm";
 import Pagination from "../Pagination/Pagination";
 
 const App = () => {
+  console.log("Hello") 
   const [currentPage, setCurrentPage] = useState(1)
   const [isModalOpen, setIsModalOpen] = useState(false)
   const [searchQuery, setSearchQuery] = useState("");
