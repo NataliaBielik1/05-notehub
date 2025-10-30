@@ -1,6 +1,4 @@
 import * as Yup from "yup";
-
-import React from 'react'
 import css from "./NoteForm.module.css"
 import { ErrorMessage, Field, Form, Formik, type FormikHelpers } from 'formik'
 import type { NewNoteContent } from "../../types/note";
